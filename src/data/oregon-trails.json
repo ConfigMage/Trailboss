@@ -1,0 +1,281 @@
+[
+  {
+    "id": "bundled-1",
+    "name": "Eagle Creek Trail",
+    "region": "Columbia River Gorge",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [-121.9197, 45.6367],
+        [-121.9156, 45.6342],
+        [-121.9098, 45.6298],
+        [-121.9034, 45.6267],
+        [-121.8976, 45.6234],
+        [-121.8912, 45.6189],
+        [-121.8867, 45.6145]
+      ]
+    },
+    "distance_miles": 12.0,
+    "elevation_gain_ft": 1200,
+    "elevation_loss_ft": 1200,
+    "high_point_ft": 1400,
+    "difficulty": "moderate",
+    "surface": ["natural", "rock"],
+    "features": ["waterfall", "views", "creek"],
+    "dog_friendly": false,
+    "permits_required": true,
+    "trailhead_coordinates": [-121.9197, 45.6367],
+    "source": "bundled",
+    "last_updated": "2024-01-15"
+  },
+  {
+    "id": "bundled-2",
+    "name": "Multnomah Falls Loop",
+    "region": "Columbia River Gorge",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [-122.1158, 45.5762],
+        [-122.1145, 45.5789],
+        [-122.1134, 45.5812],
+        [-122.1156, 45.5845],
+        [-122.1178, 45.5823],
+        [-122.1167, 45.5789],
+        [-122.1158, 45.5762]
+      ]
+    },
+    "distance_miles": 2.6,
+    "elevation_gain_ft": 700,
+    "elevation_loss_ft": 700,
+    "high_point_ft": 850,
+    "difficulty": "easy",
+    "surface": ["paved", "natural"],
+    "features": ["waterfall", "views"],
+    "dog_friendly": true,
+    "permits_required": false,
+    "trailhead_coordinates": [-122.1158, 45.5762],
+    "source": "bundled",
+    "last_updated": "2024-01-15"
+  },
+  {
+    "id": "bundled-3",
+    "name": "Mirror Lake Trail",
+    "region": "Mt. Hood",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [-121.7923, 45.3012],
+        [-121.7934, 45.3045],
+        [-121.7956, 45.3078],
+        [-121.7978, 45.3098],
+        [-121.7989, 45.3112]
+      ]
+    },
+    "distance_miles": 3.2,
+    "elevation_gain_ft": 700,
+    "elevation_loss_ft": 700,
+    "high_point_ft": 4100,
+    "difficulty": "easy",
+    "surface": ["natural"],
+    "features": ["lake", "views", "wildflowers"],
+    "dog_friendly": true,
+    "permits_required": false,
+    "trailhead_coordinates": [-121.7923, 45.3012],
+    "source": "bundled",
+    "last_updated": "2024-01-15"
+  },
+  {
+    "id": "bundled-4",
+    "name": "Timberline Trail",
+    "region": "Mt. Hood",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [-121.7110, 45.3307],
+        [-121.7234, 45.3456],
+        [-121.7389, 45.3589],
+        [-121.7567, 45.3678],
+        [-121.7712, 45.3734],
+        [-121.7856, 45.3756],
+        [-121.7989, 45.3712]
+      ]
+    },
+    "distance_miles": 41.0,
+    "elevation_gain_ft": 9000,
+    "elevation_loss_ft": 9000,
+    "high_point_ft": 7300,
+    "difficulty": "expert",
+    "surface": ["natural", "rock", "snow"],
+    "features": ["views", "wildflowers", "glacier"],
+    "dog_friendly": true,
+    "permits_required": false,
+    "trailhead_coordinates": [-121.7110, 45.3307],
+    "source": "bundled",
+    "last_updated": "2024-01-15"
+  },
+  {
+    "id": "bundled-5",
+    "name": "South Sister Summit",
+    "region": "Three Sisters",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [-121.7378, 44.0345],
+        [-121.7412, 44.0289],
+        [-121.7456, 44.0234],
+        [-121.7512, 44.0178],
+        [-121.7567, 44.0123],
+        [-121.7612, 44.0067]
+      ]
+    },
+    "distance_miles": 12.0,
+    "elevation_gain_ft": 4900,
+    "elevation_loss_ft": 4900,
+    "high_point_ft": 10358,
+    "difficulty": "hard",
+    "surface": ["natural", "rock", "scree"],
+    "features": ["views", "glacier", "volcanic"],
+    "dog_friendly": true,
+    "permits_required": true,
+    "trailhead_coordinates": [-121.7378, 44.0345],
+    "source": "bundled",
+    "last_updated": "2024-01-15"
+  },
+  {
+    "id": "bundled-6",
+    "name": "Garfield Peak Trail",
+    "region": "Crater Lake",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [-122.1467, 42.9123],
+        [-122.1434, 42.9089],
+        [-122.1398, 42.9056],
+        [-122.1367, 42.9023]
+      ]
+    },
+    "distance_miles": 3.4,
+    "elevation_gain_ft": 1010,
+    "elevation_loss_ft": 1010,
+    "high_point_ft": 8054,
+    "difficulty": "moderate",
+    "surface": ["natural", "rock"],
+    "features": ["views", "lake"],
+    "dog_friendly": false,
+    "permits_required": false,
+    "trailhead_coordinates": [-122.1467, 42.9123],
+    "source": "bundled",
+    "last_updated": "2024-01-15"
+  },
+  {
+    "id": "bundled-7",
+    "name": "Ice Lake Trail",
+    "region": "Eagle Cap Wilderness",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [-117.3234, 45.1567],
+        [-117.3189, 45.1612],
+        [-117.3145, 45.1656],
+        [-117.3098, 45.1701],
+        [-117.3056, 45.1745],
+        [-117.3012, 45.1789]
+      ]
+    },
+    "distance_miles": 15.4,
+    "elevation_gain_ft": 3200,
+    "elevation_loss_ft": 3200,
+    "high_point_ft": 8200,
+    "difficulty": "hard",
+    "surface": ["natural"],
+    "features": ["lake", "views", "wildflowers"],
+    "dog_friendly": true,
+    "permits_required": true,
+    "trailhead_coordinates": [-117.3234, 45.1567],
+    "source": "bundled",
+    "last_updated": "2024-01-15"
+  },
+  {
+    "id": "bundled-8",
+    "name": "Trail of Ten Falls",
+    "region": "Silver Falls",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [-122.6545, 44.8789],
+        [-122.6512, 44.8812],
+        [-122.6478, 44.8834],
+        [-122.6445, 44.8856],
+        [-122.6412, 44.8878],
+        [-122.6378, 44.8901],
+        [-122.6345, 44.8923]
+      ]
+    },
+    "distance_miles": 8.7,
+    "elevation_gain_ft": 800,
+    "elevation_loss_ft": 800,
+    "high_point_ft": 1650,
+    "difficulty": "moderate",
+    "surface": ["natural", "paved"],
+    "features": ["waterfall", "creek", "forest"],
+    "dog_friendly": true,
+    "permits_required": false,
+    "trailhead_coordinates": [-122.6545, 44.8789],
+    "source": "bundled",
+    "last_updated": "2024-01-15"
+  },
+  {
+    "id": "bundled-9",
+    "name": "Smith Rock - Misery Ridge",
+    "region": "Smith Rock",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [-121.1401, 44.3689],
+        [-121.1378, 44.3656],
+        [-121.1356, 44.3623],
+        [-121.1334, 44.3589],
+        [-121.1312, 44.3556]
+      ]
+    },
+    "distance_miles": 3.8,
+    "elevation_gain_ft": 850,
+    "elevation_loss_ft": 850,
+    "high_point_ft": 3200,
+    "difficulty": "moderate",
+    "surface": ["natural", "rock"],
+    "features": ["views", "rock formations"],
+    "dog_friendly": true,
+    "permits_required": false,
+    "trailhead_coordinates": [-121.1401, 44.3689],
+    "source": "bundled",
+    "last_updated": "2024-01-15"
+  },
+  {
+    "id": "bundled-10",
+    "name": "Cape Lookout Trail",
+    "region": "Oregon Coast",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [-123.9712, 45.3412],
+        [-123.9756, 45.3378],
+        [-123.9801, 45.3345],
+        [-123.9845, 45.3312],
+        [-123.9889, 45.3278]
+      ]
+    },
+    "distance_miles": 4.8,
+    "elevation_gain_ft": 400,
+    "elevation_loss_ft": 400,
+    "high_point_ft": 800,
+    "difficulty": "easy",
+    "surface": ["natural"],
+    "features": ["views", "ocean", "wildlife"],
+    "dog_friendly": true,
+    "permits_required": false,
+    "trailhead_coordinates": [-123.9712, 45.3412],
+    "source": "bundled",
+    "last_updated": "2024-01-15"
+  }
+]

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="mountain" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" style="stop-color:#2D5A3D"/>
+      <stop offset="100%" style="stop-color:#3D7A52"/>
+    </linearGradient>
+    <linearGradient id="snow" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" style="stop-color:#E8E4DC"/>
+      <stop offset="100%" style="stop-color:#FFFFFF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="50" cy="50" r="48" fill="#F5F3EF" stroke="#2D5A3D" stroke-width="2"/>
+
+  <!-- Mountain shape -->
+  <path d="M15 75 L50 25 L85 75 Z" fill="url(#mountain)"/>
+
+  <!-- Snow cap -->
+  <path d="M40 45 L50 25 L60 45 L55 50 L50 42 L45 50 Z" fill="url(#snow)"/>
+
+  <!-- Trail path -->
+  <path d="M25 70 Q35 55 50 60 Q65 65 75 55"
+        fill="none"
+        stroke="#8B7355"
+        stroke-width="3"
+        stroke-linecap="round"
+        stroke-dasharray="6,4"/>
+</svg>
